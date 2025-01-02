@@ -5,3 +5,4 @@ timestamp,category,scenario
 2024-12-31T15:19:00+05:30,fixtures,busy-week
 2024-12-31T16:24:00+05:30,fixtures,busy-week
 2025-01-01T10:20:00+05:30,sorting,same-day
+2025-01-02T09:28:00+05:30,labels,month-boundary
