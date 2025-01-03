@@ -14,3 +14,4 @@ timestamp,category,scenario
 2025-01-03T14:30:00+05:30,labels,single-day
 2025-01-03T14:37:00+05:30,labels,single-day
 2025-01-03T15:17:00+05:30,layout,dense-grid
+2025-01-03T16:23:00+05:30,labels,year-boundary
