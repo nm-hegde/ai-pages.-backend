@@ -26,3 +26,4 @@ timestamp,category,scenario
 2025-01-04T17:32:00+05:30,fixtures,sparse-week
 2025-01-04T17:41:00+05:30,sorting,reverse-date
 2025-01-04T17:48:00+05:30,sorting,same-day
+2025-01-05T10:17:00+05:30,labels,single-day
