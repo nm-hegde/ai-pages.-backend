@@ -33,3 +33,4 @@ timestamp,category,scenario
 2025-01-06T10:54:00+05:30,sorting,same-day
 2025-01-06T15:29:00+05:30,filters,weekend-activity
 2025-01-07T11:43:00+05:30,layout,compact-grid
+2025-01-07T12:09:00+05:30,fixtures,busy-week
