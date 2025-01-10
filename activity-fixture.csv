@@ -38,3 +38,4 @@ timestamp,category,scenario
 2025-01-07T14:16:00+05:30,fixtures,sparse-week
 2025-01-08T15:27:00+05:30,sorting,same-day
 2025-01-09T10:01:00+05:30,labels,single-day
+2025-01-10T14:45:00+05:30,filters,empty-result
