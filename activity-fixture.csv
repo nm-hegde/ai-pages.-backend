@@ -50,3 +50,4 @@ timestamp,category,scenario
 2025-01-12T10:56:00+05:30,labels,year-boundary
 2025-01-12T14:28:00+05:30,labels,month-boundary
 2025-01-12T17:22:00+05:30,filters,empty-result
+2025-01-13T15:23:00+05:30,fixtures,busy-week
