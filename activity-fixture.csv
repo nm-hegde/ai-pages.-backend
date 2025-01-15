@@ -59,3 +59,4 @@ timestamp,category,scenario
 2025-01-15T09:01:00+05:30,layout,compact-grid
 2025-01-15T09:56:00+05:30,layout,mobile-width
 2025-01-15T10:44:00+05:30,fixtures,busy-week
+2025-01-15T12:35:00+05:30,labels,month-boundary
