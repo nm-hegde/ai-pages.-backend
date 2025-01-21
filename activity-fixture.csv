@@ -70,3 +70,4 @@ timestamp,category,scenario
 2025-01-20T10:48:00+05:30,layout,mobile-width
 2025-01-20T17:52:00+05:30,labels,year-boundary
 2025-01-21T09:19:00+05:30,fixtures,busy-week
+2025-01-21T10:28:00+05:30,filters,empty-result
