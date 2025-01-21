@@ -73,3 +73,4 @@ timestamp,category,scenario
 2025-01-21T10:28:00+05:30,filters,empty-result
 2025-01-21T10:50:00+05:30,fixtures,sparse-week
 2025-01-21T11:04:00+05:30,sorting,reverse-date
+2025-01-21T15:11:00+05:30,fixtures,sparse-week
