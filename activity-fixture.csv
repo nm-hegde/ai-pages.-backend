@@ -77,3 +77,4 @@ timestamp,category,scenario
 2025-01-21T16:32:00+05:30,layout,dense-grid
 2025-01-21T17:10:00+05:30,filters,empty-result
 2025-01-21T17:23:00+05:30,layout,mobile-width
+2025-01-22T14:39:00+05:30,labels,single-day
