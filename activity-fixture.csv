@@ -81,3 +81,4 @@ timestamp,category,scenario
 2025-01-23T10:39:00+05:30,labels,year-boundary
 2025-01-23T12:10:00+05:30,sorting,same-day
 2025-01-23T14:24:00+05:30,filters,empty-result
+2025-01-23T15:06:00+05:30,labels,month-boundary
