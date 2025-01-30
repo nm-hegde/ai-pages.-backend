@@ -105,3 +105,4 @@ timestamp,category,scenario
 2025-01-29T16:45:00+05:30,sorting,reverse-date
 2025-01-30T13:49:00+05:30,fixtures,sparse-week
 2025-01-30T14:09:00+05:30,layout,compact-grid
+2025-01-30T14:49:00+05:30,filters,weekend-activity
