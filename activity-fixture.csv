@@ -103,3 +103,4 @@ timestamp,category,scenario
 2025-01-28T16:33:00+05:30,labels,month-boundary
 2025-01-29T09:45:00+05:30,sorting,reverse-date
 2025-01-29T16:45:00+05:30,sorting,reverse-date
+2025-01-30T13:49:00+05:30,fixtures,sparse-week
