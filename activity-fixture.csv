@@ -118,3 +118,4 @@ timestamp,category,scenario
 2025-02-03T17:00:00+05:30,labels,month-boundary
 2025-02-04T09:04:00+05:30,filters,empty-result
 2025-02-04T09:49:00+05:30,filters,empty-result
+2025-02-04T13:56:00+05:30,fixtures,sparse-week
