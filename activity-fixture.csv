@@ -117,3 +117,4 @@ timestamp,category,scenario
 2025-02-03T16:40:00+05:30,labels,year-boundary
 2025-02-03T17:00:00+05:30,labels,month-boundary
 2025-02-04T09:04:00+05:30,filters,empty-result
+2025-02-04T09:49:00+05:30,filters,empty-result
