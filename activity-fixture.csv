@@ -121,3 +121,4 @@ timestamp,category,scenario
 2025-02-04T13:56:00+05:30,fixtures,sparse-week
 2025-02-04T14:57:00+05:30,layout,mobile-width
 2025-02-04T16:42:00+05:30,layout,mobile-width
+2025-02-04T17:48:00+05:30,filters,weekend-activity
