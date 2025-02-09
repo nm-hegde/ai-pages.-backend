@@ -141,3 +141,4 @@ timestamp,category,scenario
 2025-02-09T13:00:00+05:30,filters,weekend-activity
 2025-02-09T13:01:00+05:30,layout,compact-grid
 2025-02-09T13:30:00+05:30,filters,empty-result
+2025-02-09T14:18:00+05:30,layout,mobile-width
