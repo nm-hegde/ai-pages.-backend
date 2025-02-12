@@ -157,3 +157,4 @@ timestamp,category,scenario
 2025-02-12T13:25:00+05:30,filters,empty-result
 2025-02-12T13:42:00+05:30,labels,year-boundary
 2025-02-12T14:06:00+05:30,fixtures,busy-week
+2025-02-12T14:25:00+05:30,layout,dense-grid
