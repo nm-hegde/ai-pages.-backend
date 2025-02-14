@@ -163,3 +163,4 @@ timestamp,category,scenario
 2025-02-13T10:32:00+05:30,fixtures,busy-week
 2025-02-13T11:40:00+05:30,labels,year-boundary
 2025-02-13T17:19:00+05:30,layout,compact-grid
+2025-02-14T15:37:00+05:30,filters,weekend-activity
