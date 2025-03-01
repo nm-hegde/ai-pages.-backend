@@ -209,3 +209,4 @@ timestamp,category,scenario
 2025-02-28T12:25:00+05:30,sorting,reverse-date
 2025-02-28T12:38:00+05:30,fixtures,sparse-week
 2025-02-28T14:25:00+05:30,filters,weekend-activity
+2025-03-01T11:35:00+05:30,sorting,same-day
