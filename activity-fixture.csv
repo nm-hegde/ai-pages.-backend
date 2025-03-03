@@ -218,3 +218,4 @@ timestamp,category,scenario
 2025-03-03T09:23:00+05:30,filters,weekend-activity
 2025-03-03T09:51:00+05:30,filters,empty-result
 2025-03-03T10:11:00+05:30,filters,weekend-activity
+2025-03-03T12:02:00+05:30,filters,empty-result
