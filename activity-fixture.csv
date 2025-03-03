@@ -220,3 +220,4 @@ timestamp,category,scenario
 2025-03-03T10:11:00+05:30,filters,weekend-activity
 2025-03-03T12:02:00+05:30,filters,empty-result
 2025-03-03T14:41:00+05:30,fixtures,busy-week
+2025-03-03T16:05:00+05:30,sorting,same-day
