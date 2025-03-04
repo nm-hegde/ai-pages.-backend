@@ -229,3 +229,4 @@ timestamp,category,scenario
 2025-03-04T14:32:00+05:30,filters,weekend-activity
 2025-03-04T15:27:00+05:30,sorting,reverse-date
 2025-03-04T15:28:00+05:30,labels,year-boundary
+2025-03-04T17:03:00+05:30,labels,month-boundary
