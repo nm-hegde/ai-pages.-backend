@@ -226,3 +226,4 @@ timestamp,category,scenario
 2025-03-04T12:42:00+05:30,labels,month-boundary
 2025-03-04T13:15:00+05:30,layout,compact-grid
 2025-03-04T13:44:00+05:30,sorting,same-day
+2025-03-04T14:32:00+05:30,filters,weekend-activity
