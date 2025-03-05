@@ -232,3 +232,4 @@ timestamp,category,scenario
 2025-03-04T17:03:00+05:30,labels,month-boundary
 2025-03-04T17:59:00+05:30,labels,single-day
 2025-03-05T11:45:00+05:30,filters,weekend-activity
+2025-03-05T13:16:00+05:30,fixtures,sparse-week
