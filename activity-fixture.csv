@@ -251,3 +251,4 @@ timestamp,category,scenario
 2025-03-09T16:47:00+05:30,filters,empty-result
 2025-03-10T16:10:00+05:30,labels,year-boundary
 2025-03-10T16:49:00+05:30,sorting,same-day
+2025-03-11T14:36:00+05:30,labels,month-boundary
