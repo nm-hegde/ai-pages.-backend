@@ -294,3 +294,4 @@ timestamp,category,scenario
 2025-03-25T12:55:00+05:30,sorting,same-day
 2025-03-25T14:27:00+05:30,filters,empty-result
 2025-03-25T15:17:00+05:30,filters,weekend-activity
+2025-03-27T11:26:00+05:30,labels,single-day
