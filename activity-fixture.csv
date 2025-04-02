@@ -309,3 +309,4 @@ timestamp,category,scenario
 2025-03-31T16:37:00+05:30,layout,mobile-width
 2025-04-02T10:38:00+05:30,layout,dense-grid
 2025-04-02T12:44:00+05:30,sorting,reverse-date
+2025-04-02T14:28:00+05:30,filters,weekend-activity
