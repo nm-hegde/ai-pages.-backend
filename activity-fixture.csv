@@ -326,3 +326,4 @@ timestamp,category,scenario
 2025-04-07T12:19:00+05:30,labels,single-day
 2025-04-07T12:35:00+05:30,filters,weekend-activity
 2025-04-07T14:06:00+05:30,labels,month-boundary
+2025-04-07T14:18:00+05:30,labels,month-boundary
