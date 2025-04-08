@@ -335,3 +335,4 @@ timestamp,category,scenario
 2025-04-07T17:30:00+05:30,sorting,same-day
 2025-04-08T10:00:00+05:30,filters,weekend-activity
 2025-04-08T11:54:00+05:30,layout,dense-grid
+2025-04-08T12:29:00+05:30,fixtures,sparse-week
