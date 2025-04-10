@@ -345,3 +345,4 @@ timestamp,category,scenario
 2025-04-10T10:06:00+05:30,filters,empty-result
 2025-04-10T14:52:00+05:30,sorting,same-day
 2025-04-10T16:23:00+05:30,layout,dense-grid
+2025-04-10T17:53:00+05:30,labels,year-boundary
