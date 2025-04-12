@@ -356,3 +356,4 @@ timestamp,category,scenario
 2025-04-11T14:59:00+05:30,labels,month-boundary
 2025-04-11T16:43:00+05:30,layout,dense-grid
 2025-04-11T17:14:00+05:30,layout,mobile-width
+2025-04-12T12:22:00+05:30,fixtures,sparse-week
