@@ -358,3 +358,4 @@ timestamp,category,scenario
 2025-04-11T17:14:00+05:30,layout,mobile-width
 2025-04-12T12:22:00+05:30,fixtures,sparse-week
 2025-04-12T13:48:00+05:30,fixtures,busy-week
+2025-04-13T09:04:00+05:30,labels,year-boundary
