@@ -366,3 +366,4 @@ timestamp,category,scenario
 2025-04-14T11:54:00+05:30,labels,month-boundary
 2025-04-14T16:42:00+05:30,sorting,same-day
 2025-04-15T17:04:00+05:30,filters,empty-result
+2025-04-16T09:41:00+05:30,fixtures,sparse-week
