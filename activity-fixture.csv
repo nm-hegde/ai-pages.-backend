@@ -370,3 +370,4 @@ timestamp,category,scenario
 2025-04-16T09:52:00+05:30,labels,month-boundary
 2025-04-16T11:04:00+05:30,layout,dense-grid
 2025-04-16T13:16:00+05:30,filters,empty-result
+2025-04-16T14:06:00+05:30,layout,compact-grid
