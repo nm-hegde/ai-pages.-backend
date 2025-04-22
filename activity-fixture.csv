@@ -390,3 +390,4 @@ timestamp,category,scenario
 2025-04-21T15:59:00+05:30,layout,mobile-width
 2025-04-21T16:55:00+05:30,layout,compact-grid
 2025-04-22T09:02:00+05:30,filters,weekend-activity
+2025-04-22T09:25:00+05:30,layout,dense-grid
