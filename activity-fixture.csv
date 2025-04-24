@@ -399,3 +399,4 @@ timestamp,category,scenario
 2025-04-22T17:41:00+05:30,layout,mobile-width
 2025-04-23T17:02:00+05:30,layout,compact-grid
 2025-04-24T10:19:00+05:30,layout,dense-grid
+2025-04-24T12:40:00+05:30,fixtures,sparse-week
