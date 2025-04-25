@@ -401,3 +401,4 @@ timestamp,category,scenario
 2025-04-24T10:19:00+05:30,layout,dense-grid
 2025-04-24T12:40:00+05:30,fixtures,sparse-week
 2025-04-24T17:11:00+05:30,layout,mobile-width
+2025-04-25T11:35:00+05:30,labels,single-day
