@@ -430,3 +430,4 @@ timestamp,category,scenario
 2025-05-05T13:31:00+05:30,fixtures,sparse-week
 2025-05-05T15:20:00+05:30,sorting,reverse-date
 2025-05-05T16:22:00+05:30,sorting,reverse-date
+2025-05-05T16:46:00+05:30,labels,month-boundary
