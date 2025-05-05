@@ -431,3 +431,4 @@ timestamp,category,scenario
 2025-05-05T15:20:00+05:30,sorting,reverse-date
 2025-05-05T16:22:00+05:30,sorting,reverse-date
 2025-05-05T16:46:00+05:30,labels,month-boundary
+2025-05-05T17:40:00+05:30,labels,year-boundary
