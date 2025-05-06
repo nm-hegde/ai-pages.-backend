@@ -436,3 +436,4 @@ timestamp,category,scenario
 2025-05-06T12:38:00+05:30,labels,year-boundary
 2025-05-06T13:34:00+05:30,sorting,same-day
 2025-05-06T15:42:00+05:30,sorting,same-day
+2025-05-06T15:45:00+05:30,labels,single-day
