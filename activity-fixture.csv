@@ -442,3 +442,4 @@ timestamp,category,scenario
 2025-05-06T17:56:00+05:30,filters,empty-result
 2025-05-07T11:34:00+05:30,labels,single-day
 2025-05-07T12:28:00+05:30,labels,single-day
+2025-05-07T13:04:00+05:30,fixtures,sparse-week
