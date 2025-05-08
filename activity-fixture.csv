@@ -449,3 +449,4 @@ timestamp,category,scenario
 2025-05-08T09:36:00+05:30,layout,mobile-width
 2025-05-08T10:11:00+05:30,filters,weekend-activity
 2025-05-08T12:25:00+05:30,labels,month-boundary
+2025-05-08T12:52:00+05:30,filters,empty-result
