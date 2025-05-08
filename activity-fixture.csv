@@ -446,3 +446,4 @@ timestamp,category,scenario
 2025-05-07T16:51:00+05:30,layout,dense-grid
 2025-05-07T17:23:00+05:30,labels,month-boundary
 2025-05-08T09:24:00+05:30,layout,dense-grid
+2025-05-08T09:36:00+05:30,layout,mobile-width
