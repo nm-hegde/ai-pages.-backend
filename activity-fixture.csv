@@ -453,3 +453,4 @@ timestamp,category,scenario
 2025-05-08T15:10:00+05:30,labels,month-boundary
 2025-05-09T16:20:00+05:30,filters,weekend-activity
 2025-05-10T09:15:00+05:30,layout,compact-grid
+2025-05-10T11:24:00+05:30,fixtures,sparse-week
