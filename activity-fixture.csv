@@ -455,3 +455,4 @@ timestamp,category,scenario
 2025-05-10T09:15:00+05:30,layout,compact-grid
 2025-05-10T11:24:00+05:30,fixtures,sparse-week
 2025-05-11T11:00:00+05:30,fixtures,busy-week
+2025-05-11T14:21:00+05:30,filters,empty-result
