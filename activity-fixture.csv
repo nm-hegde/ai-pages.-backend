@@ -457,3 +457,4 @@ timestamp,category,scenario
 2025-05-11T11:00:00+05:30,fixtures,busy-week
 2025-05-11T14:21:00+05:30,filters,empty-result
 2025-05-12T12:54:00+05:30,sorting,reverse-date
+2025-05-12T13:09:00+05:30,fixtures,sparse-week
