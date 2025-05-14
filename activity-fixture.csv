@@ -462,3 +462,4 @@ timestamp,category,scenario
 2025-05-13T14:22:00+05:30,layout,compact-grid
 2025-05-13T14:32:00+05:30,fixtures,sparse-week
 2025-05-14T11:20:00+05:30,layout,compact-grid
+2025-05-14T11:57:00+05:30,layout,dense-grid
