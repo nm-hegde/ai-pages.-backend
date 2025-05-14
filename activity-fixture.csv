@@ -464,3 +464,4 @@ timestamp,category,scenario
 2025-05-14T11:20:00+05:30,layout,compact-grid
 2025-05-14T11:57:00+05:30,layout,dense-grid
 2025-05-14T14:08:00+05:30,layout,dense-grid
+2025-05-14T14:29:00+05:30,labels,year-boundary
