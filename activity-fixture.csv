@@ -470,3 +470,4 @@ timestamp,category,scenario
 2025-05-15T11:24:00+05:30,labels,single-day
 2025-05-15T11:39:00+05:30,fixtures,busy-week
 2025-05-15T13:27:00+05:30,fixtures,busy-week
+2025-05-15T16:20:00+05:30,layout,mobile-width
