@@ -491,3 +491,4 @@ timestamp,category,scenario
 2025-05-21T12:32:00+05:30,labels,month-boundary
 2025-05-21T14:19:00+05:30,filters,empty-result
 2025-05-21T14:33:00+05:30,sorting,reverse-date
+2025-05-21T15:20:00+05:30,labels,single-day
