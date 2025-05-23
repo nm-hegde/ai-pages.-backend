@@ -497,3 +497,4 @@ timestamp,category,scenario
 2025-05-22T13:40:00+05:30,labels,single-day
 2025-05-22T15:15:00+05:30,labels,single-day
 2025-05-23T09:36:00+05:30,labels,month-boundary
+2025-05-23T09:46:00+05:30,layout,mobile-width
