@@ -508,3 +508,4 @@ timestamp,category,scenario
 2025-05-24T14:59:00+05:30,fixtures,sparse-week
 2025-05-25T10:53:00+05:30,fixtures,busy-week
 2025-05-25T11:26:00+05:30,labels,single-day
+2025-05-25T12:07:00+05:30,layout,compact-grid
