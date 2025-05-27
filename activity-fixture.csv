@@ -514,3 +514,4 @@ timestamp,category,scenario
 2025-05-26T12:34:00+05:30,sorting,same-day
 2025-05-26T13:23:00+05:30,fixtures,sparse-week
 2025-05-26T17:12:00+05:30,fixtures,busy-week
+2025-05-27T09:26:00+05:30,layout,mobile-width
