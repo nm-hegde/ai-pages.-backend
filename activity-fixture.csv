@@ -523,3 +523,4 @@ timestamp,category,scenario
 2025-05-29T15:17:00+05:30,fixtures,sparse-week
 2025-05-30T09:02:00+05:30,labels,single-day
 2025-05-30T12:47:00+05:30,layout,mobile-width
+2025-05-30T14:48:00+05:30,layout,dense-grid
