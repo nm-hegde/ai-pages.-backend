@@ -545,3 +545,4 @@ timestamp,category,scenario
 2025-06-06T17:54:00+05:30,filters,empty-result
 2025-06-08T16:22:00+05:30,labels,single-day
 2025-06-09T15:36:00+05:30,layout,dense-grid
+2025-06-10T17:04:00+05:30,layout,compact-grid
