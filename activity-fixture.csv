@@ -575,3 +575,4 @@ timestamp,category,scenario
 2025-06-19T10:07:00+05:30,fixtures,sparse-week
 2025-06-19T10:33:00+05:30,filters,weekend-activity
 2025-06-19T10:44:00+05:30,sorting,reverse-date
+2025-06-19T12:34:00+05:30,labels,year-boundary
