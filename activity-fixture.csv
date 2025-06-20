@@ -577,3 +577,4 @@ timestamp,category,scenario
 2025-06-19T10:44:00+05:30,sorting,reverse-date
 2025-06-19T12:34:00+05:30,labels,year-boundary
 2025-06-19T13:21:00+05:30,filters,weekend-activity
+2025-06-20T12:41:00+05:30,labels,month-boundary
