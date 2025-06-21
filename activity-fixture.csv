@@ -584,3 +584,4 @@ timestamp,category,scenario
 2025-06-20T13:51:00+05:30,sorting,reverse-date
 2025-06-20T16:42:00+05:30,layout,compact-grid
 2025-06-20T17:51:00+05:30,fixtures,sparse-week
+2025-06-21T09:51:00+05:30,layout,mobile-width
