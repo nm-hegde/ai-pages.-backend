@@ -588,3 +588,4 @@ timestamp,category,scenario
 2025-06-21T10:14:00+05:30,fixtures,sparse-week
 2025-06-21T10:21:00+05:30,layout,compact-grid
 2025-06-21T11:10:00+05:30,filters,weekend-activity
+2025-06-21T12:00:00+05:30,fixtures,busy-week
