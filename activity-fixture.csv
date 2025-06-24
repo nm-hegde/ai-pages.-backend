@@ -602,3 +602,4 @@ timestamp,category,scenario
 2025-06-23T15:01:00+05:30,layout,mobile-width
 2025-06-23T15:19:00+05:30,labels,month-boundary
 2025-06-23T17:05:00+05:30,fixtures,busy-week
+2025-06-24T13:58:00+05:30,labels,single-day
