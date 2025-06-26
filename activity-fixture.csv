@@ -606,3 +606,4 @@ timestamp,category,scenario
 2025-06-25T11:35:00+05:30,fixtures,busy-week
 2025-06-25T13:06:00+05:30,labels,month-boundary
 2025-06-26T09:03:00+05:30,filters,empty-result
+2025-06-26T09:42:00+05:30,labels,single-day
