@@ -613,3 +613,4 @@ timestamp,category,scenario
 2025-06-26T17:09:00+05:30,sorting,reverse-date
 2025-06-27T10:09:00+05:30,filters,weekend-activity
 2025-06-27T10:43:00+05:30,fixtures,sparse-week
+2025-06-27T14:52:00+05:30,layout,compact-grid
