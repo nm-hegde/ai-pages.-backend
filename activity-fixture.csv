@@ -618,3 +618,4 @@ timestamp,category,scenario
 2025-06-28T14:07:00+05:30,labels,single-day
 2025-06-28T16:39:00+05:30,sorting,same-day
 2025-06-29T10:24:00+05:30,sorting,same-day
+2025-06-29T11:30:00+05:30,filters,weekend-activity
