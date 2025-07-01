@@ -633,3 +633,4 @@ timestamp,category,scenario
 2025-07-01T13:52:00+05:30,layout,mobile-width
 2025-07-01T15:46:00+05:30,filters,weekend-activity
 2025-07-01T16:11:00+05:30,filters,empty-result
+2025-07-01T16:18:00+05:30,sorting,reverse-date
