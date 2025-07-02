@@ -636,3 +636,4 @@ timestamp,category,scenario
 2025-07-01T16:18:00+05:30,sorting,reverse-date
 2025-07-01T16:35:00+05:30,layout,mobile-width
 2025-07-01T17:45:00+05:30,labels,year-boundary
+2025-07-02T09:07:00+05:30,filters,empty-result
