@@ -646,3 +646,4 @@ timestamp,category,scenario
 2025-07-05T13:24:00+05:30,fixtures,busy-week
 2025-07-05T13:49:00+05:30,filters,weekend-activity
 2025-07-05T15:48:00+05:30,filters,empty-result
+2025-07-05T16:23:00+05:30,layout,dense-grid
