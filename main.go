@@ -3,6 +3,7 @@ package main
 import (
 	"bookstore/database"
 	"bookstore/routes"
+	"bookstore/storage"
 	"log"
 	"os"
 	"time"
@@ -15,7 +16,7 @@ import (
 
 func main() {
 	database.ConnectDB()
-
+	storage.Connect()
 	router := gin.Default()
 	router.Use(cors.New(cors.Config{
 		AllowOrigins:     []string{"*"}, // Change this for production

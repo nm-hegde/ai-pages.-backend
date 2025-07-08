@@ -3,6 +3,7 @@ package database
 import (
 	"fmt"
 	"log"
+	"os"
 
 	_ "github.com/joho/godotenv/autoload"
 
@@ -16,7 +17,7 @@ var DB *gorm.DB
 
 func ConnectDB() {
 
-	dsn := "postgres://avnadmin:AVNS_h838AM4ym48oGQAHCBi@pg-3ce0a6e1-superusxr-b8ec.g.aivencloud.com:20039/ai-pages?sslmode=require"
+	dsn := os.Getenv("DATABASE_URL")
 	if dsn == "" {
 		log.Fatal("DATABASE_URL is not set")
 	}

@@ -16,11 +16,12 @@ func BookRoutes(router *gin.RouterGroup) {
 		books.POST("/upload", controllers.UploadBook)
 		books.GET("/:id/cover", controllers.GetBookCover)
 		books.GET("/:id/pdf", controllers.GetBookPDF)
-	}
-	protected := router.Group("/auth") // `/api/v1/auth`
-	protected.Use(middlewares.AuthMiddleware())
-	{
-		protected.POST("/:id/like", controllers.LikeBook)
-		protected.POST("/:id/comment", controllers.AddComment)
+
+		books.Use(middlewares.AuthMiddleware())
+		{
+			books.POST("/:id/like", controllers.LikeBook)
+			books.DELETE("/:id/unlike", controllers.UnlikeBook)
+			books.POST("/:id/comment", controllers.AddComment)
+		}
 	}
 }

@@ -1,13 +1,15 @@
 package controllers
 
 import (
+	"bookstore/constants"
 	"bookstore/database"
 	"bookstore/models"
-	"io"
+	"bookstore/utils"
 	"net/http"
 	"strings"
 
 	"github.com/gin-gonic/gin"
+	"gorm.io/gorm"
 )
 
 // controllers/books.go
@@ -25,47 +27,33 @@ func UploadBook(c *gin.Context) {
 	}
 	title := c.PostForm("title")
 	author := c.PostForm("author")
-	// Handle Cover Image File
 	coverFileHeader, err := c.FormFile("coverImageFile")
 	if err != nil {
 		c.JSON(http.StatusBadRequest, gin.H{"error": "Cover image file is required"})
 		return
 	}
-	coverFile, err := coverFileHeader.Open()
+	coverImageURL, err := utils.UploadFileToSupabase(coverFileHeader)
 	if err != nil {
-		c.JSON(http.StatusInternalServerError, gin.H{"error": "Failed to open cover image"})
-		return
-	}
-	defer coverFile.Close()
-	coverImageData, err := io.ReadAll(coverFile)
-	if err != nil {
-		c.JSON(http.StatusInternalServerError, gin.H{"error": "Failed to read cover image"})
+		c.JSON(http.StatusInternalServerError, gin.H{"error": "Failed to upload cover image: " + err.Error()})
 		return
 	}
 
-	// Handle PDF File (similar logic)
 	pdfFileHeader, err := c.FormFile("pdfFile")
 	if err != nil {
 		c.JSON(http.StatusBadRequest, gin.H{"error": "PDF file is required"})
 		return
 	}
-	pdfFile, err := pdfFileHeader.Open()
+	pdfURL, err := utils.UploadFileToSupabase(pdfFileHeader)
 	if err != nil {
-		c.JSON(http.StatusInternalServerError, gin.H{"error": "Failed to open PDF file"})
-		return
-	}
-	defer pdfFile.Close()
-	pdfData, err := io.ReadAll(pdfFile)
-	if err != nil {
-		c.JSON(http.StatusInternalServerError, gin.H{"error": "Failed to read PDF file"})
+		c.JSON(http.StatusInternalServerError, gin.H{"error": "Failed to upload PDF file: " + err.Error()})
 		return
 	}
 
 	book := models.Book{
 		Title:       title,
 		Author:      author,
-		CoverImage:  coverImageData,
-		PDFData:     pdfData,
+		CoverImage:  coverImageURL,
+		PDFURL:      pdfURL,
 		Tags:        cleanedTags,
 		Description: description,
 	}
@@ -75,7 +63,7 @@ func UploadBook(c *gin.Context) {
 		return
 	}
 
-	c.JSON(http.StatusCreated, gin.H{"message": "Book uploaded successfully via multipart", "book_id": book.ID})
+	c.JSON(http.StatusCreated, gin.H{"message": "Book uploaded successfully", "book_id": book.ID})
 }
 func GetBooks(c *gin.Context) {
 	var books []models.Book
@@ -96,20 +84,118 @@ func GetBooks(c *gin.Context) {
 	c.JSON(http.StatusOK, responseBooks)
 }
 func LikeBook(c *gin.Context) {
+	email, exists := c.Get(string(constants.ContextUserEmailKey))
+	if !exists {
+		c.JSON(http.StatusUnauthorized, gin.H{"error": "User not authenticated"})
+		return
+	}
+
+	var user models.User
+	if err := database.DB.Where("email = ?", email).First(&user).Error; err != nil {
+		c.JSON(http.StatusUnauthorized, gin.H{"error": "Authenticated user not found in database"})
+		return
+	}
+
 	bookID := c.Param("id")
 	var book models.Book
-
 	if err := database.DB.First(&book, bookID).Error; err != nil {
 		c.JSON(http.StatusNotFound, gin.H{"error": "Book not found"})
 		return
 	}
 
-	book.Likes++
-	database.DB.Save(&book)
+	err := database.DB.Model(&user).Association("LikedBooks").Append(&book)
+	if err != nil {
+		c.JSON(http.StatusInternalServerError, gin.H{"error": "Could not like the book, you may have already liked it"})
+		return
+	}
 
-	c.JSON(http.StatusOK, gin.H{"message": "Book liked", "likes": book.Likes})
+	database.DB.Model(&book).Update("likes", gorm.Expr("likes + 1"))
+
+	c.JSON(http.StatusOK, gin.H{"message": "Book liked successfully"})
+}
+func UnlikeBook(c *gin.Context) {
+	email, exists := c.Get(string(constants.ContextUserEmailKey))
+	if !exists {
+		c.JSON(http.StatusUnauthorized, gin.H{"error": "User not authenticated"})
+		return
+	}
+
+	var user models.User
+	if err := database.DB.Where("email = ?", email).First(&user).Error; err != nil {
+		c.JSON(http.StatusUnauthorized, gin.H{"error": "Authenticated user not found in database"})
+		return
+	}
+
+	bookID := c.Param("id")
+	var book models.Book
+	if err := database.DB.First(&book, bookID).Error; err != nil {
+		c.JSON(http.StatusNotFound, gin.H{"error": "Book not found"})
+		return
+	}
+
+	err := database.DB.Model(&user).Association("LikedBooks").Delete(&book)
+	if err != nil {
+		c.JSON(http.StatusInternalServerError, gin.H{"error": "Could not unlike the book"})
+		return
+	}
+
+	database.DB.Model(&book).Where("likes > 0").Update("likes", gorm.Expr("likes - 1"))
+
+	c.JSON(http.StatusOK, gin.H{"message": "Book unliked successfully"})
 }
 
+func GetBookCover(c *gin.Context) {
+	bookID := c.Param("id")
+	var book models.Book
+
+	if err := database.DB.Select("cover_image").First(&book, bookID).Error; err != nil {
+		c.JSON(http.StatusNotFound, gin.H{"error": "Book not found"})
+		return
+	}
+
+	if book.CoverImage == "" {
+		c.JSON(http.StatusNotFound, gin.H{"error": "Cover image not found for this book"})
+		return
+	}
+
+	c.Redirect(http.StatusFound, book.CoverImage)
+}
+
+func GetBookPDF(c *gin.Context) {
+	bookID := c.Param("id")
+	var book models.Book
+
+	if err := database.DB.Select("pdf_url").First(&book, bookID).Error; err != nil {
+		c.JSON(http.StatusNotFound, gin.H{"error": "Book not found"})
+		return
+	}
+
+	if book.PDFURL == "" {
+		c.JSON(http.StatusNotFound, gin.H{"error": "PDF not found for this book"})
+		return
+	}
+
+	c.Redirect(http.StatusFound, book.PDFURL)
+}
+
+func GetFeaturedBooks(c *gin.Context) {
+	var books []models.Book
+	database.DB.Order("likes desc").Limit(3).Find(&books)
+
+	var responseBooks []map[string]interface{}
+	for _, book := range books {
+		responseBooks = append(responseBooks, map[string]interface{}{
+			"id":          book.ID,
+			"title":       book.Title,
+			"author":      book.Author,
+			"likes":       book.Likes,
+			"tags":        book.Tags,
+			"description": book.Description,
+		})
+	}
+
+	c.JSON(http.StatusOK, responseBooks)
+}
 func GetBookContent(c *gin.Context) {
 	type CommentResponse struct {
 		ID       uint   `json:"id"`
@@ -130,9 +216,9 @@ func GetBookContent(c *gin.Context) {
 	responseComments := make([]CommentResponse, 0, len(comments))
 	for _, comment := range comments {
 		responseComments = append(responseComments, CommentResponse{
-			ID:     comment.ID,
+			ID:       comment.ID,
 			Username: comment.Username,
-			Text:   comment.Content,
+			Text:     comment.Content,
 		})
 	}
 	c.JSON(http.StatusOK, gin.H{
@@ -141,62 +227,4 @@ func GetBookContent(c *gin.Context) {
 		"likes":    book.Likes,
 		"comments": responseComments,
 	})
-}
-
-func GetBookCover(c *gin.Context) {
-	bookID := c.Param("id")
-	var book models.Book
-
-	if err := database.DB.Select("cover_image").First(&book, bookID).Error; err != nil {
-		c.JSON(http.StatusNotFound, gin.H{"error": "Book not found"})
-		return
-	}
-
-	if len(book.CoverImage) == 0 {
-		c.JSON(http.StatusNotFound, gin.H{"error": "Cover image not found for this book"})
-		return
-	}
-
-	contentType := http.DetectContentType(book.CoverImage)
-	c.Header("Content-Type", contentType)
-	c.Data(http.StatusOK, contentType, book.CoverImage)
-}
-
-func GetBookPDF(c *gin.Context) {
-	bookID := c.Param("id")
-	var book models.Book
-
-	if err := database.DB.Select("pdf_data", "title").First(&book, bookID).Error; err != nil {
-		c.JSON(http.StatusNotFound, gin.H{"error": "Book not found"})
-		return
-	}
-
-	if len(book.PDFData) == 0 {
-		c.JSON(http.StatusNotFound, gin.H{"error": "PDF not found for this book"})
-		return
-	}
-
-	contentType := "application/pdf"
-	c.Header("Content-Type", contentType)
-	c.Header("Content-Disposition", "inline; filename=\""+book.Title+".pdf\"")
-	c.Data(http.StatusOK, contentType, book.PDFData)
-}
-
-func GetFeaturedBooks(c *gin.Context) {
-	var books []models.Book
-	database.DB.Order("likes desc").Limit(3).Find(&books)
-
-	var responseBooks []map[string]interface{}
-	for _, book := range books {
-		responseBooks = append(responseBooks, map[string]interface{}{
-			"id":          book.ID,
-			"title":       book.Title,
-			"author":      book.Author,
-			"likes":       book.Likes,
-			"tags":        book.Tags,
-			"description": book.Description,
-		})
-	}
-
-	c.JSON(http.StatusOK, responseBooks)
 }
