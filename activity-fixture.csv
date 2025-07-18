@@ -678,3 +678,4 @@ timestamp,category,scenario
 2025-07-17T13:27:00+05:30,layout,compact-grid
 2025-07-17T16:48:00+05:30,filters,weekend-activity
 2025-07-17T17:33:00+05:30,layout,compact-grid
+2025-07-18T10:03:00+05:30,sorting,reverse-date
