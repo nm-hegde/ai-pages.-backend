@@ -684,3 +684,4 @@ timestamp,category,scenario
 2025-07-18T13:46:00+05:30,fixtures,busy-week
 2025-07-18T14:40:00+05:30,fixtures,sparse-week
 2025-07-19T11:19:00+05:30,layout,compact-grid
+2025-07-19T14:46:00+05:30,layout,mobile-width
