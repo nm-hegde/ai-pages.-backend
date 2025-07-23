@@ -691,3 +691,4 @@ timestamp,category,scenario
 2025-07-23T11:00:00+05:30,layout,mobile-width
 2025-07-23T11:58:00+05:30,layout,mobile-width
 2025-07-23T14:05:00+05:30,sorting,same-day
+2025-07-23T14:40:00+05:30,labels,month-boundary
