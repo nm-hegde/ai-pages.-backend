@@ -695,3 +695,4 @@ timestamp,category,scenario
 2025-07-23T16:14:00+05:30,filters,empty-result
 2025-07-23T16:47:00+05:30,layout,compact-grid
 2025-07-24T10:38:00+05:30,labels,year-boundary
+2025-07-24T15:59:00+05:30,labels,single-day
