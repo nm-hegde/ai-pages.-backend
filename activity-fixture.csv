@@ -706,3 +706,4 @@ timestamp,category,scenario
 2025-07-25T13:43:00+05:30,layout,dense-grid
 2025-07-25T17:18:00+05:30,fixtures,busy-week
 2025-07-27T12:09:00+05:30,layout,dense-grid
+2025-07-28T11:22:00+05:30,fixtures,sparse-week
