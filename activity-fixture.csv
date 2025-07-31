@@ -713,3 +713,4 @@ timestamp,category,scenario
 2025-07-31T11:58:00+05:30,labels,single-day
 2025-07-31T14:12:00+05:30,labels,month-boundary
 2025-07-31T15:14:00+05:30,filters,weekend-activity
+2025-07-31T16:46:00+05:30,fixtures,sparse-week
