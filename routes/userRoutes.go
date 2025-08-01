@@ -15,7 +15,7 @@ func UserRoutes(router *gin.RouterGroup) {
 	protected := router.Group("/user") // `/api/v1/user`
 	protected.Use(middlewares.AuthMiddleware())
 	{
-		protected.GET("/getme", controllers.GetMe)
+		protected.POST("/getme", controllers.GetMe)
 		protected.POST("/upload-profile", controllers.UploadUserProfile)
 	}
 }

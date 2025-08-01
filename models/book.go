@@ -14,4 +14,5 @@ type Book struct {
 	Likes       int            `json:"likes" gorm:"default:0"`
 	Tags        pq.StringArray `json:"tags" gorm:"type:text[]"`
 	Description string         `json:"description" gorm:"not null"`
+	Comments    []Comment      `json:"comments,omitempty"`
 }

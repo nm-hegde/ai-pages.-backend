@@ -21,7 +21,6 @@ func GetMe(c *gin.Context) {
 		c.JSON(http.StatusUnauthorized, gin.H{"error": "Invalid credentials"})
 		return
 	}
-	print(user.LikedBooks)
 	c.JSON(http.StatusOK, gin.H{"username": user.Username, "email": user.Email, "name": user.Name, "profileImage": user.ProfilePicture, "likedBooks": user.LikedBooks})
 
 }

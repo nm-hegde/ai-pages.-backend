@@ -83,6 +83,7 @@ func GetBooks(c *gin.Context) {
 
 	c.JSON(http.StatusOK, responseBooks)
 }
+
 func LikeBook(c *gin.Context) {
 	email, exists := c.Get(string(constants.ContextUserEmailKey))
 	if !exists {
@@ -91,7 +92,7 @@ func LikeBook(c *gin.Context) {
 	}
 
 	var user models.User
-	if err := database.DB.Where("email = ?", email).First(&user).Error; err != nil {
+	if err := database.DB.Preload("LikedBooks").Where("email = ?", email).First(&user).Error; err != nil {
 		c.JSON(http.StatusUnauthorized, gin.H{"error": "Authenticated user not found in database"})
 		return
 	}
@@ -103,9 +104,16 @@ func LikeBook(c *gin.Context) {
 		return
 	}
 
+	for _, likedBook := range user.LikedBooks {
+		if likedBook.ID == book.ID {
+			c.JSON(http.StatusConflict, gin.H{"error": "You have already liked this book"})
+			return
+		}
+	}
+
 	err := database.DB.Model(&user).Association("LikedBooks").Append(&book)
 	if err != nil {
-		c.JSON(http.StatusInternalServerError, gin.H{"error": "Could not like the book, you may have already liked it"})
+		c.JSON(http.StatusInternalServerError, gin.H{"error": "Could not like the book"})
 		return
 	}
 
