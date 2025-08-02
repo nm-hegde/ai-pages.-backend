@@ -716,3 +716,4 @@ timestamp,category,scenario
 2025-07-31T16:46:00+05:30,fixtures,sparse-week
 2025-08-01T11:05:00+05:30,sorting,same-day
 2025-08-02T09:41:00+05:30,fixtures,sparse-week
+2025-08-02T13:50:00+05:30,filters,weekend-activity
