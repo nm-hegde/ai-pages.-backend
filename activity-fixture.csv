@@ -725,3 +725,4 @@ timestamp,category,scenario
 2025-08-03T14:04:00+05:30,sorting,same-day
 2025-08-03T15:58:00+05:30,labels,month-boundary
 2025-08-03T17:12:00+05:30,filters,empty-result
+2025-08-03T17:47:00+05:30,labels,single-day
