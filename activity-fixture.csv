@@ -737,3 +737,4 @@ timestamp,category,scenario
 2025-08-06T10:52:00+05:30,fixtures,busy-week
 2025-08-06T13:57:00+05:30,labels,year-boundary
 2025-08-06T14:07:00+05:30,fixtures,busy-week
+2025-08-06T14:49:00+05:30,layout,compact-grid
