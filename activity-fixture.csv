@@ -739,3 +739,4 @@ timestamp,category,scenario
 2025-08-06T14:07:00+05:30,fixtures,busy-week
 2025-08-06T14:49:00+05:30,layout,compact-grid
 2025-08-06T15:28:00+05:30,fixtures,busy-week
+2025-08-06T16:36:00+05:30,filters,empty-result
