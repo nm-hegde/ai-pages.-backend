@@ -751,3 +751,4 @@ timestamp,category,scenario
 2025-08-11T09:18:00+05:30,layout,mobile-width
 2025-08-11T09:40:00+05:30,layout,compact-grid
 2025-08-11T14:30:00+05:30,layout,compact-grid
+2025-08-11T14:42:00+05:30,filters,weekend-activity
