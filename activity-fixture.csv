@@ -763,3 +763,4 @@ timestamp,category,scenario
 2025-08-14T10:25:00+05:30,labels,single-day
 2025-08-14T10:47:00+05:30,fixtures,busy-week
 2025-08-15T11:15:00+05:30,labels,month-boundary
+2025-08-15T11:24:00+05:30,labels,single-day
