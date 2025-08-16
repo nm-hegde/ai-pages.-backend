@@ -769,3 +769,4 @@ timestamp,category,scenario
 2025-08-15T17:40:00+05:30,labels,year-boundary
 2025-08-16T10:40:00+05:30,sorting,reverse-date
 2025-08-16T12:28:00+05:30,sorting,same-day
+2025-08-16T12:40:00+05:30,layout,dense-grid
