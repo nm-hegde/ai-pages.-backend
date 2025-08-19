@@ -782,3 +782,4 @@ timestamp,category,scenario
 2025-08-19T11:11:00+05:30,layout,dense-grid
 2025-08-19T11:19:00+05:30,layout,compact-grid
 2025-08-19T12:59:00+05:30,filters,weekend-activity
+2025-08-19T15:15:00+05:30,sorting,same-day
