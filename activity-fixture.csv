@@ -779,3 +779,4 @@ timestamp,category,scenario
 2025-08-18T15:43:00+05:30,layout,mobile-width
 2025-08-18T16:56:00+05:30,layout,compact-grid
 2025-08-19T11:01:00+05:30,sorting,reverse-date
+2025-08-19T11:11:00+05:30,layout,dense-grid
