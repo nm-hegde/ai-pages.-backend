@@ -790,3 +790,4 @@ timestamp,category,scenario
 2025-08-20T10:58:00+05:30,layout,mobile-width
 2025-08-20T13:34:00+05:30,layout,dense-grid
 2025-08-20T13:43:00+05:30,layout,compact-grid
+2025-08-20T14:45:00+05:30,filters,weekend-activity
