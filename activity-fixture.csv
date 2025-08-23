@@ -799,3 +799,4 @@ timestamp,category,scenario
 2025-08-22T13:23:00+05:30,sorting,same-day
 2025-08-22T16:15:00+05:30,labels,year-boundary
 2025-08-23T10:09:00+05:30,filters,empty-result
+2025-08-23T10:24:00+05:30,filters,weekend-activity
