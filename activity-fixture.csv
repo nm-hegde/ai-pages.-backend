@@ -805,3 +805,4 @@ timestamp,category,scenario
 2025-08-25T09:27:00+05:30,fixtures,sparse-week
 2025-08-25T09:36:00+05:30,labels,year-boundary
 2025-08-25T11:16:00+05:30,labels,year-boundary
+2025-08-25T13:34:00+05:30,layout,compact-grid
