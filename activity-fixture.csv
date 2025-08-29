@@ -815,3 +815,4 @@ timestamp,category,scenario
 2025-08-28T09:23:00+05:30,filters,weekend-activity
 2025-08-28T10:12:00+05:30,filters,empty-result
 2025-08-28T16:11:00+05:30,sorting,same-day
+2025-08-29T09:25:00+05:30,labels,year-boundary
