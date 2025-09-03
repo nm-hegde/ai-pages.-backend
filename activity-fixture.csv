@@ -838,3 +838,4 @@ timestamp,category,scenario
 2025-09-03T10:32:00+05:30,layout,compact-grid
 2025-09-03T11:03:00+05:30,layout,compact-grid
 2025-09-03T11:32:00+05:30,filters,empty-result
+2025-09-03T12:38:00+05:30,labels,month-boundary
