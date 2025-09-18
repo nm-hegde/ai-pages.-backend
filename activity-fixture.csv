@@ -882,3 +882,4 @@ timestamp,category,scenario
 2025-09-17T13:31:00+05:30,filters,empty-result
 2025-09-17T17:45:00+05:30,sorting,same-day
 2025-09-18T12:33:00+05:30,filters,weekend-activity
+2025-09-18T13:08:00+05:30,layout,mobile-width
