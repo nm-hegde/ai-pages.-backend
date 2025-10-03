@@ -932,3 +932,4 @@ timestamp,category,scenario
 2025-10-03T11:08:00+05:30,labels,month-boundary
 2025-10-03T12:23:00+05:30,filters,weekend-activity
 2025-10-03T14:23:00+05:30,filters,empty-result
+2025-10-03T14:28:00+05:30,sorting,same-day
