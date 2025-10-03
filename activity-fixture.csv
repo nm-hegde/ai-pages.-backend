@@ -929,3 +929,4 @@ timestamp,category,scenario
 2025-10-03T09:00:00+05:30,layout,compact-grid
 2025-10-03T09:37:00+05:30,layout,dense-grid
 2025-10-03T10:59:00+05:30,fixtures,sparse-week
+2025-10-03T11:08:00+05:30,labels,month-boundary
