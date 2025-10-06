@@ -944,3 +944,4 @@ timestamp,category,scenario
 2025-10-05T17:58:00+05:30,layout,compact-grid
 2025-10-06T10:03:00+05:30,sorting,reverse-date
 2025-10-06T11:28:00+05:30,fixtures,sparse-week
+2025-10-06T14:28:00+05:30,layout,mobile-width
