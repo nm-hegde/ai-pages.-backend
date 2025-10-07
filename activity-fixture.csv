@@ -948,3 +948,4 @@ timestamp,category,scenario
 2025-10-06T17:31:00+05:30,filters,weekend-activity
 2025-10-07T12:17:00+05:30,fixtures,sparse-week
 2025-10-07T12:44:00+05:30,labels,single-day
+2025-10-07T12:45:00+05:30,layout,mobile-width
