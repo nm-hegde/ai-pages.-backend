@@ -971,3 +971,4 @@ timestamp,category,scenario
 2025-10-11T15:36:00+05:30,fixtures,busy-week
 2025-10-11T15:39:00+05:30,layout,mobile-width
 2025-10-12T10:10:00+05:30,layout,dense-grid
+2025-10-13T10:30:00+05:30,labels,year-boundary
