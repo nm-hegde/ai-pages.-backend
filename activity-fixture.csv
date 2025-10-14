@@ -974,3 +974,4 @@ timestamp,category,scenario
 2025-10-13T10:30:00+05:30,labels,year-boundary
 2025-10-13T13:51:00+05:30,fixtures,busy-week
 2025-10-13T17:57:00+05:30,sorting,reverse-date
+2025-10-14T11:04:00+05:30,labels,month-boundary
