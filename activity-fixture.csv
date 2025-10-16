@@ -987,3 +987,4 @@ timestamp,category,scenario
 2025-10-16T12:38:00+05:30,filters,empty-result
 2025-10-16T14:22:00+05:30,labels,year-boundary
 2025-10-16T15:32:00+05:30,filters,empty-result
+2025-10-16T17:38:00+05:30,labels,month-boundary
