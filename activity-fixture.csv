@@ -994,3 +994,4 @@ timestamp,category,scenario
 2025-10-17T12:46:00+05:30,sorting,reverse-date
 2025-10-17T14:35:00+05:30,labels,single-day
 2025-10-17T16:54:00+05:30,sorting,same-day
+2025-10-17T16:55:00+05:30,fixtures,sparse-week
