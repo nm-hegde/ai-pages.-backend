@@ -996,3 +996,4 @@ timestamp,category,scenario
 2025-10-17T16:54:00+05:30,sorting,same-day
 2025-10-17T16:55:00+05:30,fixtures,sparse-week
 2025-10-17T17:01:00+05:30,filters,weekend-activity
+2025-10-17T17:53:00+05:30,fixtures,sparse-week
