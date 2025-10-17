@@ -989,3 +989,4 @@ timestamp,category,scenario
 2025-10-16T15:32:00+05:30,filters,empty-result
 2025-10-16T17:38:00+05:30,labels,month-boundary
 2025-10-17T09:54:00+05:30,filters,weekend-activity
+2025-10-17T11:13:00+05:30,fixtures,sparse-week
