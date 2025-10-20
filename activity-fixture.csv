@@ -1001,3 +1001,4 @@ timestamp,category,scenario
 2025-10-18T12:50:00+05:30,fixtures,sparse-week
 2025-10-18T15:13:00+05:30,layout,dense-grid
 2025-10-18T15:18:00+05:30,layout,mobile-width
+2025-10-20T11:24:00+05:30,layout,dense-grid
