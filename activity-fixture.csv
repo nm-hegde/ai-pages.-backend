@@ -1026,3 +1026,4 @@ timestamp,category,scenario
 2025-10-24T13:14:00+05:30,layout,compact-grid
 2025-10-25T09:35:00+05:30,labels,single-day
 2025-10-25T10:32:00+05:30,labels,month-boundary
+2025-10-25T10:55:00+05:30,fixtures,sparse-week
