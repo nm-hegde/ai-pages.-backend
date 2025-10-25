@@ -1024,3 +1024,4 @@ timestamp,category,scenario
 2025-10-23T17:38:00+05:30,sorting,reverse-date
 2025-10-24T09:08:00+05:30,layout,mobile-width
 2025-10-24T13:14:00+05:30,layout,compact-grid
+2025-10-25T09:35:00+05:30,labels,single-day
