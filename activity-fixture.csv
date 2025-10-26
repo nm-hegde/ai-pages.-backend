@@ -1029,3 +1029,4 @@ timestamp,category,scenario
 2025-10-25T10:55:00+05:30,fixtures,sparse-week
 2025-10-25T15:17:00+05:30,sorting,reverse-date
 2025-10-26T11:11:00+05:30,sorting,same-day
+2025-10-26T16:17:00+05:30,layout,mobile-width
