@@ -1037,3 +1037,4 @@ timestamp,category,scenario
 2025-10-28T17:40:00+05:30,fixtures,busy-week
 2025-10-29T13:22:00+05:30,labels,single-day
 2025-10-30T09:05:00+05:30,fixtures,busy-week
+2025-10-30T09:40:00+05:30,layout,compact-grid
