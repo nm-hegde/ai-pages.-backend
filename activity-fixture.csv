@@ -1041,3 +1041,4 @@ timestamp,category,scenario
 2025-10-30T17:22:00+05:30,filters,weekend-activity
 2025-10-30T17:36:00+05:30,fixtures,busy-week
 2025-10-31T11:26:00+05:30,fixtures,busy-week
+2025-10-31T17:27:00+05:30,labels,month-boundary
