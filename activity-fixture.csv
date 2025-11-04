@@ -1056,3 +1056,4 @@ timestamp,category,scenario
 2025-11-02T12:39:00+05:30,layout,dense-grid
 2025-11-03T10:17:00+05:30,labels,year-boundary
 2025-11-03T16:40:00+05:30,fixtures,sparse-week
+2025-11-04T09:36:00+05:30,sorting,same-day
