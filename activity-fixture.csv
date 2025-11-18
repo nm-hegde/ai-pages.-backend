@@ -1089,3 +1089,4 @@ timestamp,category,scenario
 2025-11-18T11:02:00+05:30,filters,weekend-activity
 2025-11-18T11:33:00+05:30,labels,year-boundary
 2025-11-18T13:06:00+05:30,labels,single-day
+2025-11-18T13:10:00+05:30,layout,compact-grid
