@@ -1093,3 +1093,4 @@ timestamp,category,scenario
 2025-11-18T14:44:00+05:30,fixtures,busy-week
 2025-11-18T16:43:00+05:30,layout,dense-grid
 2025-11-19T11:01:00+05:30,fixtures,busy-week
+2025-11-19T15:24:00+05:30,layout,compact-grid
