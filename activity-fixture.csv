@@ -1099,3 +1099,4 @@ timestamp,category,scenario
 2025-11-20T14:18:00+05:30,labels,month-boundary
 2025-11-20T14:21:00+05:30,labels,month-boundary
 2025-11-20T14:29:00+05:30,filters,empty-result
+2025-11-21T11:43:00+05:30,filters,weekend-activity
