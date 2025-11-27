@@ -1114,3 +1114,4 @@ timestamp,category,scenario
 2025-11-26T14:17:00+05:30,labels,single-day
 2025-11-27T10:39:00+05:30,labels,month-boundary
 2025-11-27T14:46:00+05:30,fixtures,busy-week
+2025-11-27T14:54:00+05:30,labels,year-boundary
