@@ -1129,3 +1129,4 @@ timestamp,category,scenario
 2025-11-30T14:08:00+05:30,filters,empty-result
 2025-12-01T13:21:00+05:30,filters,weekend-activity
 2025-12-02T11:29:00+05:30,labels,month-boundary
+2025-12-02T14:40:00+05:30,layout,compact-grid
