@@ -1150,3 +1150,4 @@ timestamp,category,scenario
 2025-12-10T09:52:00+05:30,labels,single-day
 2025-12-10T12:50:00+05:30,layout,dense-grid
 2025-12-10T13:10:00+05:30,sorting,same-day
+2025-12-10T13:57:00+05:30,labels,year-boundary
