@@ -1187,3 +1187,4 @@ timestamp,category,scenario
 2025-12-18T11:12:00+05:30,filters,weekend-activity
 2025-12-18T12:17:00+05:30,layout,mobile-width
 2025-12-18T16:20:00+05:30,layout,mobile-width
+2025-12-18T16:24:00+05:30,sorting,reverse-date
