@@ -1210,3 +1210,4 @@ timestamp,category,scenario
 2025-12-23T14:27:00+05:30,layout,mobile-width
 2025-12-23T15:40:00+05:30,fixtures,sparse-week
 2025-12-23T15:42:00+05:30,labels,year-boundary
+2025-12-24T13:28:00+05:30,filters,weekend-activity
