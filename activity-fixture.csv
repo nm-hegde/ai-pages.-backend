@@ -1218,3 +1218,4 @@ timestamp,category,scenario
 2025-12-25T12:57:00+05:30,fixtures,busy-week
 2025-12-25T14:20:00+05:30,filters,empty-result
 2025-12-25T15:07:00+05:30,sorting,same-day
+2025-12-25T15:55:00+05:30,filters,weekend-activity
