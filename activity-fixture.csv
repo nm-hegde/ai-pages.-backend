@@ -1225,3 +1225,4 @@ timestamp,category,scenario
 2025-12-26T11:07:00+05:30,labels,month-boundary
 2025-12-26T12:45:00+05:30,layout,mobile-width
 2025-12-26T16:51:00+05:30,sorting,reverse-date
+2025-12-27T09:52:00+05:30,fixtures,sparse-week
