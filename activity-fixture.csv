@@ -1235,3 +1235,4 @@ timestamp,category,scenario
 2025-12-28T12:50:00+05:30,filters,weekend-activity
 2025-12-28T15:23:00+05:30,fixtures,sparse-week
 2025-12-28T16:55:00+05:30,labels,month-boundary
+2025-12-29T09:00:00+05:30,fixtures,busy-week
