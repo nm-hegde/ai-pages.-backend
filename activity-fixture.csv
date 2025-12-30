@@ -1242,3 +1242,4 @@ timestamp,category,scenario
 2025-12-29T17:14:00+05:30,sorting,reverse-date
 2025-12-29T17:38:00+05:30,filters,weekend-activity
 2025-12-30T09:35:00+05:30,sorting,same-day
+2025-12-30T09:48:00+05:30,labels,single-day
