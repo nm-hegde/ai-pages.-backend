@@ -1250,3 +1250,4 @@ timestamp,category,scenario
 2025-12-31T14:36:00+05:30,layout,dense-grid
 2025-12-31T15:06:00+05:30,labels,year-boundary
 2025-12-31T16:38:00+05:30,labels,year-boundary
+2025-12-31T17:14:00+05:30,layout,mobile-width
