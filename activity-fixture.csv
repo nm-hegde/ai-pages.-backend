@@ -1253,3 +1253,4 @@ timestamp,category,scenario
 2025-12-31T17:14:00+05:30,layout,mobile-width
 2026-01-01T16:54:00+05:30,fixtures,busy-week
 2026-01-02T12:41:00+05:30,labels,single-day
+2026-01-03T11:59:00+05:30,labels,year-boundary
