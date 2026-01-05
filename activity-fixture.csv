@@ -1257,3 +1257,4 @@ timestamp,category,scenario
 2026-01-04T09:01:00+05:30,fixtures,busy-week
 2026-01-04T14:14:00+05:30,filters,empty-result
 2026-01-05T09:33:00+05:30,sorting,same-day
+2026-01-05T11:27:00+05:30,fixtures,sparse-week
