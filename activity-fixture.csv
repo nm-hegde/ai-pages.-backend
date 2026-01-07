@@ -1262,3 +1262,4 @@ timestamp,category,scenario
 2026-01-05T14:06:00+05:30,fixtures,sparse-week
 2026-01-05T16:34:00+05:30,labels,month-boundary
 2026-01-06T17:40:00+05:30,filters,weekend-activity
+2026-01-07T09:04:00+05:30,layout,mobile-width
