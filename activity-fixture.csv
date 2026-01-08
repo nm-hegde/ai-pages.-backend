@@ -1266,3 +1266,4 @@ timestamp,category,scenario
 2026-01-07T13:46:00+05:30,filters,weekend-activity
 2026-01-08T15:51:00+05:30,labels,single-day
 2026-01-08T17:04:00+05:30,labels,single-day
+2026-01-08T17:08:00+05:30,labels,month-boundary
