@@ -1291,3 +1291,4 @@ timestamp,category,scenario
 2026-01-15T14:36:00+05:30,fixtures,busy-week
 2026-01-15T14:37:00+05:30,labels,year-boundary
 2026-01-15T15:44:00+05:30,layout,dense-grid
+2026-01-16T15:44:00+05:30,fixtures,sparse-week
