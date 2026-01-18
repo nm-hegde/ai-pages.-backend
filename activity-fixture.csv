@@ -1296,3 +1296,4 @@ timestamp,category,scenario
 2026-01-17T16:53:00+05:30,sorting,reverse-date
 2026-01-18T09:30:00+05:30,labels,month-boundary
 2026-01-18T09:49:00+05:30,labels,single-day
+2026-01-18T14:12:00+05:30,fixtures,sparse-week
