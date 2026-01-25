@@ -1310,3 +1310,4 @@ timestamp,category,scenario
 2026-01-24T11:05:00+05:30,sorting,same-day
 2026-01-24T14:31:00+05:30,fixtures,busy-week
 2026-01-25T12:40:00+05:30,labels,month-boundary
+2026-01-25T16:37:00+05:30,labels,year-boundary
