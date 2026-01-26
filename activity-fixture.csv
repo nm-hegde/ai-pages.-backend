@@ -1313,3 +1313,4 @@ timestamp,category,scenario
 2026-01-25T16:37:00+05:30,labels,year-boundary
 2026-01-25T17:32:00+05:30,filters,empty-result
 2026-01-26T10:06:00+05:30,filters,empty-result
+2026-01-26T15:25:00+05:30,layout,dense-grid
