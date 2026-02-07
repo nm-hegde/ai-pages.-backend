@@ -1336,3 +1336,4 @@ timestamp,category,scenario
 2026-02-03T11:09:00+05:30,filters,empty-result
 2026-02-03T14:26:00+05:30,layout,mobile-width
 2026-02-04T10:30:00+05:30,fixtures,sparse-week
+2026-02-07T09:20:00+05:30,filters,empty-result
