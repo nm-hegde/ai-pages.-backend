@@ -1365,3 +1365,4 @@ timestamp,category,scenario
 2026-02-18T12:05:00+05:30,sorting,reverse-date
 2026-02-19T09:54:00+05:30,layout,mobile-width
 2026-02-19T10:26:00+05:30,labels,year-boundary
+2026-02-19T11:07:00+05:30,fixtures,sparse-week
