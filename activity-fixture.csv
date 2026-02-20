@@ -1371,3 +1371,4 @@ timestamp,category,scenario
 2026-02-19T17:10:00+05:30,labels,year-boundary
 2026-02-19T17:49:00+05:30,labels,month-boundary
 2026-02-19T17:59:00+05:30,layout,mobile-width
+2026-02-20T09:32:00+05:30,layout,compact-grid
