@@ -1378,3 +1378,4 @@ timestamp,category,scenario
 2026-02-22T14:12:00+05:30,fixtures,busy-week
 2026-02-23T15:25:00+05:30,layout,compact-grid
 2026-02-24T11:31:00+05:30,fixtures,busy-week
+2026-02-24T11:54:00+05:30,layout,mobile-width
