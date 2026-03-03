@@ -1391,3 +1391,4 @@ timestamp,category,scenario
 2026-03-01T14:06:00+05:30,filters,weekend-activity
 2026-03-02T12:04:00+05:30,labels,month-boundary
 2026-03-02T16:35:00+05:30,sorting,reverse-date
+2026-03-03T09:14:00+05:30,filters,empty-result
