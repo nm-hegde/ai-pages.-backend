@@ -1420,3 +1420,4 @@ timestamp,category,scenario
 2026-03-15T15:25:00+05:30,fixtures,sparse-week
 2026-03-15T16:07:00+05:30,fixtures,sparse-week
 2026-03-16T11:15:00+05:30,layout,mobile-width
+2026-03-16T15:56:00+05:30,labels,month-boundary
