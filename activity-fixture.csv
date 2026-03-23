@@ -1441,3 +1441,4 @@ timestamp,category,scenario
 2026-03-23T11:52:00+05:30,layout,mobile-width
 2026-03-23T13:21:00+05:30,sorting,reverse-date
 2026-03-23T14:02:00+05:30,labels,month-boundary
+2026-03-23T14:11:00+05:30,layout,dense-grid
