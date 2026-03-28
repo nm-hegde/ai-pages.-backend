@@ -1462,3 +1462,4 @@ timestamp,category,scenario
 2026-03-27T16:30:00+05:30,filters,weekend-activity
 2026-03-27T17:12:00+05:30,sorting,same-day
 2026-03-28T11:12:00+05:30,layout,compact-grid
+2026-03-28T14:58:00+05:30,layout,mobile-width
