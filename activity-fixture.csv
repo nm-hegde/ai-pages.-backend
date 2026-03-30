@@ -1469,3 +1469,4 @@ timestamp,category,scenario
 2026-03-30T11:02:00+05:30,fixtures,sparse-week
 2026-03-30T11:37:00+05:30,filters,empty-result
 2026-03-30T16:10:00+05:30,labels,month-boundary
+2026-03-30T16:59:00+05:30,layout,mobile-width
