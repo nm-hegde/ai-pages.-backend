@@ -1506,3 +1506,4 @@ timestamp,category,scenario
 2026-04-13T14:37:00+05:30,fixtures,sparse-week
 2026-04-14T09:34:00+05:30,fixtures,busy-week
 2026-04-14T10:56:00+05:30,sorting,reverse-date
+2026-04-14T11:49:00+05:30,filters,empty-result
