@@ -1510,3 +1510,4 @@ timestamp,category,scenario
 2026-04-14T13:18:00+05:30,sorting,reverse-date
 2026-04-15T09:09:00+05:30,layout,mobile-width
 2026-04-15T10:16:00+05:30,fixtures,busy-week
+2026-04-15T10:59:00+05:30,layout,compact-grid
