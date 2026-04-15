@@ -1508,3 +1508,4 @@ timestamp,category,scenario
 2026-04-14T10:56:00+05:30,sorting,reverse-date
 2026-04-14T11:49:00+05:30,filters,empty-result
 2026-04-14T13:18:00+05:30,sorting,reverse-date
+2026-04-15T09:09:00+05:30,layout,mobile-width
