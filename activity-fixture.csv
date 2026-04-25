@@ -1538,3 +1538,4 @@ timestamp,category,scenario
 2026-04-23T12:44:00+05:30,layout,mobile-width
 2026-04-24T12:26:00+05:30,layout,mobile-width
 2026-04-24T17:08:00+05:30,filters,empty-result
+2026-04-25T12:05:00+05:30,layout,dense-grid
