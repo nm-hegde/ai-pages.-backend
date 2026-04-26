@@ -1540,3 +1540,4 @@ timestamp,category,scenario
 2026-04-24T17:08:00+05:30,filters,empty-result
 2026-04-25T12:05:00+05:30,layout,dense-grid
 2026-04-26T09:45:00+05:30,sorting,reverse-date
+2026-04-26T10:06:00+05:30,labels,month-boundary
