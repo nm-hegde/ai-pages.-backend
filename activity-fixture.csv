@@ -1551,3 +1551,4 @@ timestamp,category,scenario
 2026-04-30T11:04:00+05:30,filters,weekend-activity
 2026-05-01T09:53:00+05:30,labels,year-boundary
 2026-05-01T15:33:00+05:30,fixtures,sparse-week
+2026-05-02T11:52:00+05:30,filters,empty-result
