@@ -1559,3 +1559,4 @@ timestamp,category,scenario
 2026-05-03T14:13:00+05:30,labels,year-boundary
 2026-05-03T15:12:00+05:30,layout,dense-grid
 2026-05-03T16:54:00+05:30,sorting,reverse-date
+2026-05-03T17:07:00+05:30,layout,compact-grid
