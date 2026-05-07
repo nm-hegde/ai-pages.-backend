@@ -1574,3 +1574,4 @@ timestamp,category,scenario
 2026-05-06T13:07:00+05:30,sorting,same-day
 2026-05-06T15:15:00+05:30,layout,mobile-width
 2026-05-06T16:28:00+05:30,fixtures,busy-week
+2026-05-07T17:48:00+05:30,filters,weekend-activity
