@@ -1589,3 +1589,4 @@ timestamp,category,scenario
 2026-05-13T16:18:00+05:30,labels,month-boundary
 2026-05-13T16:20:00+05:30,filters,empty-result
 2026-05-13T17:45:00+05:30,labels,month-boundary
+2026-05-14T14:47:00+05:30,filters,weekend-activity
