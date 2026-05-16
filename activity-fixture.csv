@@ -1602,3 +1602,4 @@ timestamp,category,scenario
 2026-05-16T09:25:00+05:30,fixtures,busy-week
 2026-05-16T11:07:00+05:30,fixtures,busy-week
 2026-05-16T13:06:00+05:30,labels,year-boundary
+2026-05-16T13:11:00+05:30,layout,compact-grid
