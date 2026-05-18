@@ -1613,3 +1613,4 @@ timestamp,category,scenario
 2026-05-18T14:56:00+05:30,layout,dense-grid
 2026-05-18T14:58:00+05:30,fixtures,busy-week
 2026-05-18T16:07:00+05:30,labels,single-day
+2026-05-18T16:28:00+05:30,labels,month-boundary
