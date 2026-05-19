@@ -1620,3 +1620,4 @@ timestamp,category,scenario
 2026-05-19T13:26:00+05:30,sorting,reverse-date
 2026-05-19T14:22:00+05:30,sorting,same-day
 2026-05-19T15:29:00+05:30,layout,compact-grid
+2026-05-19T16:18:00+05:30,layout,mobile-width
