@@ -1630,3 +1630,4 @@ timestamp,category,scenario
 2026-05-20T14:38:00+05:30,layout,compact-grid
 2026-05-20T14:39:00+05:30,filters,empty-result
 2026-05-20T15:19:00+05:30,layout,mobile-width
+2026-05-20T15:52:00+05:30,fixtures,sparse-week
