@@ -1644,3 +1644,4 @@ timestamp,category,scenario
 2026-05-27T14:03:00+05:30,filters,empty-result
 2026-05-28T12:10:00+05:30,fixtures,busy-week
 2026-05-28T17:37:00+05:30,layout,compact-grid
+2026-05-29T13:51:00+05:30,fixtures,sparse-week
