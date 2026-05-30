@@ -1646,3 +1646,4 @@ timestamp,category,scenario
 2026-05-28T17:37:00+05:30,layout,compact-grid
 2026-05-29T13:51:00+05:30,fixtures,sparse-week
 2026-05-30T13:53:00+05:30,labels,month-boundary
+2026-05-30T17:59:00+05:30,sorting,reverse-date
