@@ -1656,3 +1656,4 @@ timestamp,category,scenario
 2026-06-01T17:05:00+05:30,layout,mobile-width
 2026-06-02T11:16:00+05:30,layout,dense-grid
 2026-06-02T13:51:00+05:30,sorting,same-day
+2026-06-02T17:37:00+05:30,layout,compact-grid
