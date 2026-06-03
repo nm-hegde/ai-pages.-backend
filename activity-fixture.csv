@@ -1658,3 +1658,4 @@ timestamp,category,scenario
 2026-06-02T13:51:00+05:30,sorting,same-day
 2026-06-02T17:37:00+05:30,layout,compact-grid
 2026-06-03T09:00:00+05:30,sorting,same-day
+2026-06-03T09:15:00+05:30,fixtures,busy-week
