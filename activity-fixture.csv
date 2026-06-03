@@ -1664,3 +1664,4 @@ timestamp,category,scenario
 2026-06-03T13:31:00+05:30,layout,mobile-width
 2026-06-03T14:24:00+05:30,labels,month-boundary
 2026-06-03T15:33:00+05:30,labels,year-boundary
+2026-06-03T16:09:00+05:30,sorting,same-day
