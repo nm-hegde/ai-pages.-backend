@@ -1672,3 +1672,4 @@ timestamp,category,scenario
 2026-06-05T09:04:00+05:30,labels,single-day
 2026-06-05T09:40:00+05:30,labels,month-boundary
 2026-06-05T13:51:00+05:30,fixtures,sparse-week
+2026-06-05T14:33:00+05:30,layout,mobile-width
