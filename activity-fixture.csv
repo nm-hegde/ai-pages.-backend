@@ -1689,3 +1689,4 @@ timestamp,category,scenario
 2026-06-08T15:52:00+05:30,layout,mobile-width
 2026-06-08T16:58:00+05:30,sorting,same-day
 2026-06-10T13:51:00+05:30,layout,compact-grid
+2026-06-11T10:05:00+05:30,fixtures,sparse-week
