@@ -1694,3 +1694,4 @@ timestamp,category,scenario
 2026-06-11T10:32:00+05:30,sorting,reverse-date
 2026-06-11T12:31:00+05:30,layout,dense-grid
 2026-06-12T11:07:00+05:30,fixtures,sparse-week
+2026-06-12T11:37:00+05:30,labels,month-boundary
