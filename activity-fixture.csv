@@ -1699,3 +1699,4 @@ timestamp,category,scenario
 2026-06-12T14:29:00+05:30,layout,dense-grid
 2026-06-12T16:40:00+05:30,sorting,same-day
 2026-06-12T17:19:00+05:30,labels,single-day
+2026-06-14T09:00:00+05:30,labels,month-boundary
