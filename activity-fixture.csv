@@ -1701,3 +1701,4 @@ timestamp,category,scenario
 2026-06-12T17:19:00+05:30,labels,single-day
 2026-06-14T09:00:00+05:30,labels,month-boundary
 2026-06-14T10:12:00+05:30,filters,weekend-activity
+2026-06-14T12:57:00+05:30,labels,year-boundary
