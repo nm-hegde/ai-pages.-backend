@@ -1713,3 +1713,4 @@ timestamp,category,scenario
 2026-06-17T13:28:00+05:30,layout,dense-grid
 2026-06-17T15:20:00+05:30,fixtures,sparse-week
 2026-06-17T16:58:00+05:30,filters,weekend-activity
+2026-06-18T09:27:00+05:30,fixtures,busy-week
