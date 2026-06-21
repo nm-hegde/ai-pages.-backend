@@ -1721,3 +1721,4 @@ timestamp,category,scenario
 2026-06-20T11:54:00+05:30,layout,compact-grid
 2026-06-20T12:35:00+05:30,filters,empty-result
 2026-06-21T12:25:00+05:30,fixtures,sparse-week
+2026-06-21T12:53:00+05:30,layout,dense-grid
