@@ -1737,3 +1737,4 @@ timestamp,category,scenario
 2026-06-25T16:52:00+05:30,fixtures,sparse-week
 2026-06-25T17:49:00+05:30,labels,single-day
 2026-06-26T11:54:00+05:30,fixtures,busy-week
+2026-06-26T12:29:00+05:30,filters,weekend-activity
