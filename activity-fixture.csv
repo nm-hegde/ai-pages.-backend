@@ -1749,3 +1749,4 @@ timestamp,category,scenario
 2026-06-28T11:51:00+05:30,fixtures,sparse-week
 2026-06-28T16:54:00+05:30,filters,empty-result
 2026-06-28T17:27:00+05:30,labels,month-boundary
+2026-06-28T17:44:00+05:30,sorting,same-day
