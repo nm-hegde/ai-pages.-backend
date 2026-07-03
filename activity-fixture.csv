@@ -1760,3 +1760,4 @@ timestamp,category,scenario
 2026-07-02T13:09:00+05:30,layout,dense-grid
 2026-07-02T16:15:00+05:30,layout,compact-grid
 2026-07-03T09:36:00+05:30,sorting,same-day
+2026-07-03T09:49:00+05:30,labels,single-day
