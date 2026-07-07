@@ -1774,3 +1774,4 @@ timestamp,category,scenario
 2026-07-06T10:29:00+05:30,layout,mobile-width
 2026-07-06T11:39:00+05:30,filters,empty-result
 2026-07-07T11:17:00+05:30,fixtures,sparse-week
+2026-07-07T13:50:00+05:30,filters,weekend-activity
