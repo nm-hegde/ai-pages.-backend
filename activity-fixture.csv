@@ -1790,3 +1790,4 @@ timestamp,category,scenario
 2026-07-11T13:41:00+05:30,filters,empty-result
 2026-07-11T15:19:00+05:30,fixtures,busy-week
 2026-07-12T13:08:00+05:30,layout,mobile-width
+2026-07-12T14:27:00+05:30,labels,single-day
