@@ -1793,3 +1793,4 @@ timestamp,category,scenario
 2026-07-12T14:27:00+05:30,labels,single-day
 2026-07-12T15:30:00+05:30,fixtures,sparse-week
 2026-07-12T17:01:00+05:30,layout,dense-grid
+2026-07-13T11:43:00+05:30,sorting,same-day
