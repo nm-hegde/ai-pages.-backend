@@ -1797,3 +1797,4 @@ timestamp,category,scenario
 2026-07-13T15:39:00+05:30,fixtures,sparse-week
 2026-07-14T09:54:00+05:30,layout,dense-grid
 2026-07-14T10:24:00+05:30,fixtures,busy-week
+2026-07-14T10:53:00+05:30,layout,mobile-width
