@@ -1802,3 +1802,4 @@ timestamp,category,scenario
 2026-07-14T11:18:00+05:30,filters,weekend-activity
 2026-07-14T11:19:00+05:30,labels,single-day
 2026-07-14T13:06:00+05:30,labels,single-day
+2026-07-14T13:28:00+05:30,labels,month-boundary
