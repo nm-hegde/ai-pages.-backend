@@ -1819,3 +1819,4 @@ timestamp,category,scenario
 2026-07-19T10:35:00+05:30,sorting,reverse-date
 2026-07-19T11:03:00+05:30,fixtures,sparse-week
 2026-07-19T14:42:00+05:30,filters,empty-result
+2026-07-19T15:32:00+05:30,layout,compact-grid
