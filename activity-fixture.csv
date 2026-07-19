@@ -1823,3 +1823,4 @@ timestamp,category,scenario
 2026-07-19T15:40:00+05:30,fixtures,sparse-week
 2026-07-19T16:30:00+05:30,sorting,reverse-date
 2026-07-19T17:20:00+05:30,labels,single-day
+2026-07-19T17:22:00+05:30,filters,empty-result
