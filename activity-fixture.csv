@@ -1865,3 +1865,4 @@ timestamp,category,scenario
 2026-08-01T09:46:00+05:30,labels,year-boundary
 2026-08-01T10:56:00+05:30,labels,month-boundary
 2026-08-01T12:54:00+05:30,fixtures,sparse-week
+2026-08-01T14:31:00+05:30,labels,single-day
