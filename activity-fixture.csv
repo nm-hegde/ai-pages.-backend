@@ -1863,3 +1863,4 @@ timestamp,category,scenario
 2026-07-31T15:28:00+05:30,layout,mobile-width
 2026-07-31T17:48:00+05:30,fixtures,sparse-week
 2026-08-01T09:46:00+05:30,labels,year-boundary
+2026-08-01T10:56:00+05:30,labels,month-boundary
