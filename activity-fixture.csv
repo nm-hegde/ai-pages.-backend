@@ -1884,3 +1884,4 @@ timestamp,category,scenario
 2026-08-05T13:03:00+05:30,filters,empty-result
 2026-08-05T14:27:00+05:30,sorting,same-day
 2026-08-05T15:06:00+05:30,layout,dense-grid
+2026-08-05T15:42:00+05:30,sorting,same-day
