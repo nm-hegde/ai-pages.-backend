@@ -1891,3 +1891,4 @@ timestamp,category,scenario
 2026-08-06T14:03:00+05:30,filters,weekend-activity
 2026-08-08T09:29:00+05:30,sorting,reverse-date
 2026-08-08T10:00:00+05:30,layout,compact-grid
+2026-08-08T12:52:00+05:30,fixtures,sparse-week
