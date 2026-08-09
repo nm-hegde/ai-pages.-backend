@@ -1896,3 +1896,4 @@ timestamp,category,scenario
 2026-08-08T14:08:00+05:30,labels,single-day
 2026-08-08T14:22:00+05:30,sorting,same-day
 2026-08-08T15:28:00+05:30,filters,weekend-activity
+2026-08-09T13:25:00+05:30,fixtures,sparse-week
