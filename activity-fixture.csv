@@ -1928,3 +1928,4 @@ timestamp,category,scenario
 2026-08-17T11:10:00+05:30,labels,single-day
 2026-08-17T12:16:00+05:30,filters,weekend-activity
 2026-08-17T13:12:00+05:30,layout,compact-grid
+2026-08-17T17:25:00+05:30,fixtures,sparse-week
