@@ -1933,3 +1933,4 @@ timestamp,category,scenario
 2026-08-18T13:51:00+05:30,filters,empty-result
 2026-08-19T09:13:00+05:30,sorting,same-day
 2026-08-19T10:09:00+05:30,labels,month-boundary
+2026-08-19T12:54:00+05:30,fixtures,sparse-week
