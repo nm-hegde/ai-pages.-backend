@@ -1931,3 +1931,4 @@ timestamp,category,scenario
 2026-08-17T17:25:00+05:30,fixtures,sparse-week
 2026-08-18T13:16:00+05:30,labels,year-boundary
 2026-08-18T13:51:00+05:30,filters,empty-result
+2026-08-19T09:13:00+05:30,sorting,same-day
