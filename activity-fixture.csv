@@ -1942,3 +1942,4 @@ timestamp,category,scenario
 2026-08-20T17:21:00+05:30,fixtures,sparse-week
 2026-08-21T09:36:00+05:30,filters,weekend-activity
 2026-08-21T10:38:00+05:30,filters,empty-result
+2026-08-21T16:29:00+05:30,layout,compact-grid
