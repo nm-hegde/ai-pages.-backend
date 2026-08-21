@@ -1940,3 +1940,4 @@ timestamp,category,scenario
 2026-08-20T15:19:00+05:30,labels,month-boundary
 2026-08-20T16:16:00+05:30,layout,dense-grid
 2026-08-20T17:21:00+05:30,fixtures,sparse-week
+2026-08-21T09:36:00+05:30,filters,weekend-activity
