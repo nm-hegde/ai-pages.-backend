@@ -1950,3 +1950,4 @@ timestamp,category,scenario
 2026-08-22T12:22:00+05:30,layout,mobile-width
 2026-08-22T13:50:00+05:30,fixtures,busy-week
 2026-08-22T13:55:00+05:30,layout,compact-grid
+2026-08-22T14:38:00+05:30,sorting,same-day
