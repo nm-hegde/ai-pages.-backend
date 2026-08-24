@@ -1956,3 +1956,4 @@ timestamp,category,scenario
 2026-08-23T12:13:00+05:30,filters,weekend-activity
 2026-08-23T12:27:00+05:30,filters,weekend-activity
 2026-08-23T16:50:00+05:30,fixtures,busy-week
+2026-08-24T10:24:00+05:30,labels,single-day
