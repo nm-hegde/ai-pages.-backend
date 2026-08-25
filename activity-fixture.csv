@@ -1963,3 +1963,4 @@ timestamp,category,scenario
 2026-08-25T12:39:00+05:30,fixtures,sparse-week
 2026-08-25T14:14:00+05:30,layout,mobile-width
 2026-08-25T15:27:00+05:30,labels,single-day
+2026-08-25T16:15:00+05:30,labels,year-boundary
