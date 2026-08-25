@@ -1959,3 +1959,4 @@ timestamp,category,scenario
 2026-08-24T10:24:00+05:30,labels,single-day
 2026-08-24T13:19:00+05:30,fixtures,busy-week
 2026-08-24T17:22:00+05:30,sorting,reverse-date
+2026-08-25T10:07:00+05:30,sorting,same-day
