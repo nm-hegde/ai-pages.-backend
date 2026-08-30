@@ -1975,3 +1975,4 @@ timestamp,category,scenario
 2026-08-30T12:17:00+05:30,layout,mobile-width
 2026-08-30T13:18:00+05:30,filters,weekend-activity
 2026-08-30T14:03:00+05:30,fixtures,busy-week
+2026-08-30T15:51:00+05:30,labels,month-boundary
