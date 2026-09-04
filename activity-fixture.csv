@@ -1988,3 +1988,4 @@ timestamp,category,scenario
 2026-09-03T10:36:00+05:30,filters,weekend-activity
 2026-09-03T13:07:00+05:30,filters,empty-result
 2026-09-03T16:01:00+05:30,filters,empty-result
+2026-09-04T12:24:00+05:30,layout,dense-grid
