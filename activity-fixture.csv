@@ -2004,3 +2004,4 @@ timestamp,category,scenario
 2026-09-08T10:45:00+05:30,sorting,same-day
 2026-09-08T14:36:00+05:30,layout,compact-grid
 2026-09-09T09:12:00+05:30,labels,year-boundary
+2026-09-09T09:48:00+05:30,fixtures,sparse-week
