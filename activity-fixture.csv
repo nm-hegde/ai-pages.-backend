@@ -2012,3 +2012,4 @@ timestamp,category,scenario
 2026-09-10T09:36:00+05:30,filters,empty-result
 2026-09-10T10:34:00+05:30,layout,mobile-width
 2026-09-10T12:37:00+05:30,sorting,same-day
+2026-09-10T13:16:00+05:30,filters,weekend-activity
