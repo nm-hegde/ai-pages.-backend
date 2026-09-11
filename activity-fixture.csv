@@ -2017,3 +2017,4 @@ timestamp,category,scenario
 2026-09-10T13:56:00+05:30,filters,weekend-activity
 2026-09-11T11:49:00+05:30,fixtures,sparse-week
 2026-09-11T12:02:00+05:30,labels,year-boundary
+2026-09-11T12:34:00+05:30,sorting,same-day
