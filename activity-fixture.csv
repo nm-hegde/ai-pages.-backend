@@ -2033,3 +2033,4 @@ timestamp,category,scenario
 2026-09-15T10:17:00+05:30,fixtures,sparse-week
 2026-09-16T10:29:00+05:30,layout,dense-grid
 2026-09-16T11:05:00+05:30,sorting,reverse-date
+2026-09-16T11:16:00+05:30,layout,compact-grid
