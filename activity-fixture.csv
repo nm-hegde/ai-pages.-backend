@@ -2057,3 +2057,4 @@ timestamp,category,scenario
 2026-09-23T09:32:00+05:30,fixtures,sparse-week
 2026-09-23T11:05:00+05:30,labels,single-day
 2026-09-23T11:48:00+05:30,layout,compact-grid
+2026-09-23T12:58:00+05:30,layout,mobile-width
