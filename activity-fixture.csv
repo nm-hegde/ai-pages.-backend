@@ -2088,3 +2088,4 @@ timestamp,category,scenario
 2026-09-30T17:23:00+05:30,labels,month-boundary
 2026-10-01T10:12:00+05:30,labels,month-boundary
 2026-10-01T10:39:00+05:30,labels,year-boundary
+2026-10-01T12:04:00+05:30,layout,compact-grid
