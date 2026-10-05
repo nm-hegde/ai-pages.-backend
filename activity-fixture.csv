@@ -2110,3 +2110,4 @@ timestamp,category,scenario
 2026-10-05T13:28:00+05:30,sorting,same-day
 2026-10-05T15:31:00+05:30,labels,single-day
 2026-10-05T15:49:00+05:30,fixtures,busy-week
+2026-10-05T17:36:00+05:30,layout,compact-grid
