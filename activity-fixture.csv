@@ -2122,3 +2122,4 @@ timestamp,category,scenario
 2026-10-08T09:51:00+05:30,filters,empty-result
 2026-10-08T15:43:00+05:30,labels,single-day
 2026-10-08T16:48:00+05:30,sorting,reverse-date
+2026-10-09T10:35:00+05:30,labels,month-boundary
