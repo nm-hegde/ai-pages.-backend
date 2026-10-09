@@ -2128,3 +2128,4 @@ timestamp,category,scenario
 2026-10-09T13:32:00+05:30,labels,year-boundary
 2026-10-09T13:49:00+05:30,filters,empty-result
 2026-10-09T14:20:00+05:30,fixtures,sparse-week
+2026-10-09T16:53:00+05:30,filters,weekend-activity
