@@ -2132,3 +2132,4 @@ timestamp,category,scenario
 2026-10-10T12:01:00+05:30,fixtures,busy-week
 2026-10-10T15:58:00+05:30,fixtures,busy-week
 2026-10-10T17:55:00+05:30,labels,year-boundary
+2026-10-11T10:19:00+05:30,filters,weekend-activity
