@@ -2136,3 +2136,4 @@ timestamp,category,scenario
 2026-10-11T10:50:00+05:30,labels,year-boundary
 2026-10-11T11:32:00+05:30,filters,weekend-activity
 2026-10-11T11:37:00+05:30,sorting,reverse-date
+2026-10-11T11:58:00+05:30,labels,single-day
