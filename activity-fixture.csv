@@ -2142,3 +2142,4 @@ timestamp,category,scenario
 2026-10-11T14:44:00+05:30,sorting,reverse-date
 2026-10-12T11:06:00+05:30,layout,compact-grid
 2026-10-13T11:09:00+05:30,layout,mobile-width
+2026-10-13T12:18:00+05:30,layout,dense-grid
