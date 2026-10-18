@@ -2163,3 +2163,4 @@ timestamp,category,scenario
 2026-10-17T15:50:00+05:30,layout,mobile-width
 2026-10-17T16:47:00+05:30,sorting,reverse-date
 2026-10-17T17:56:00+05:30,labels,month-boundary
+2026-10-18T16:10:00+05:30,filters,empty-result
