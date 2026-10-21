@@ -2172,3 +2172,4 @@ timestamp,category,scenario
 2026-10-21T13:12:00+05:30,labels,month-boundary
 2026-10-21T13:23:00+05:30,labels,year-boundary
 2026-10-21T13:34:00+05:30,sorting,same-day
+2026-10-21T14:03:00+05:30,filters,weekend-activity
