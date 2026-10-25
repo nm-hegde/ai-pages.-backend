@@ -2190,3 +2190,4 @@ timestamp,category,scenario
 2026-10-24T17:02:00+05:30,sorting,reverse-date
 2026-10-25T10:15:00+05:30,filters,empty-result
 2026-10-25T11:07:00+05:30,sorting,reverse-date
+2026-10-25T13:09:00+05:30,fixtures,sparse-week
