@@ -2215,3 +2215,4 @@ timestamp,category,scenario
 2026-11-03T14:56:00+05:30,filters,weekend-activity
 2026-11-04T16:58:00+05:30,labels,single-day
 2026-11-05T10:41:00+05:30,layout,compact-grid
+2026-11-05T11:14:00+05:30,fixtures,busy-week
