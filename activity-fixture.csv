@@ -2224,3 +2224,4 @@ timestamp,category,scenario
 2026-11-07T10:45:00+05:30,filters,empty-result
 2026-11-07T17:13:00+05:30,filters,weekend-activity
 2026-11-07T17:47:00+05:30,sorting,same-day
+2026-11-08T09:25:00+05:30,layout,mobile-width
