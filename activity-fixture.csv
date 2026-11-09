@@ -2230,3 +2230,4 @@ timestamp,category,scenario
 2026-11-08T15:34:00+05:30,labels,year-boundary
 2026-11-08T17:30:00+05:30,filters,empty-result
 2026-11-09T09:40:00+05:30,fixtures,sparse-week
+2026-11-09T09:46:00+05:30,layout,dense-grid
