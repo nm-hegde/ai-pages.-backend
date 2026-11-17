@@ -2249,3 +2249,4 @@ timestamp,category,scenario
 2026-11-14T16:06:00+05:30,labels,single-day
 2026-11-16T13:43:00+05:30,filters,weekend-activity
 2026-11-17T09:42:00+05:30,filters,weekend-activity
+2026-11-17T12:27:00+05:30,filters,empty-result
