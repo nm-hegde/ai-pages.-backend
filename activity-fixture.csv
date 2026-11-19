@@ -2259,3 +2259,4 @@ timestamp,category,scenario
 2026-11-18T15:46:00+05:30,filters,empty-result
 2026-11-18T16:09:00+05:30,layout,compact-grid
 2026-11-18T16:48:00+05:30,sorting,same-day
+2026-11-19T10:48:00+05:30,fixtures,sparse-week
