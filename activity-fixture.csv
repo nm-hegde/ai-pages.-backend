@@ -2273,3 +2273,4 @@ timestamp,category,scenario
 2026-11-22T11:52:00+05:30,fixtures,busy-week
 2026-11-22T14:59:00+05:30,filters,weekend-activity
 2026-11-24T14:52:00+05:30,layout,mobile-width
+2026-11-25T10:42:00+05:30,layout,dense-grid
