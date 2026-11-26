@@ -2278,3 +2278,4 @@ timestamp,category,scenario
 2026-11-25T14:40:00+05:30,sorting,reverse-date
 2026-11-25T14:53:00+05:30,labels,year-boundary
 2026-11-26T10:25:00+05:30,filters,weekend-activity
+2026-11-26T10:28:00+05:30,sorting,same-day
