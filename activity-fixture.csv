@@ -2282,3 +2282,4 @@ timestamp,category,scenario
 2026-11-26T10:40:00+05:30,sorting,reverse-date
 2026-11-26T13:21:00+05:30,filters,weekend-activity
 2026-11-26T14:53:00+05:30,fixtures,busy-week
+2026-11-26T16:47:00+05:30,filters,weekend-activity
