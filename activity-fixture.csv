@@ -2297,3 +2297,4 @@ timestamp,category,scenario
 2026-12-02T17:57:00+05:30,layout,dense-grid
 2026-12-03T09:22:00+05:30,filters,empty-result
 2026-12-03T10:20:00+05:30,sorting,reverse-date
+2026-12-03T16:11:00+05:30,labels,month-boundary
