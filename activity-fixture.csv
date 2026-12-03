@@ -2295,3 +2295,4 @@ timestamp,category,scenario
 2026-12-02T09:35:00+05:30,fixtures,sparse-week
 2026-12-02T11:44:00+05:30,fixtures,busy-week
 2026-12-02T17:57:00+05:30,layout,dense-grid
+2026-12-03T09:22:00+05:30,filters,empty-result
