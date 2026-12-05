@@ -2301,3 +2301,4 @@ timestamp,category,scenario
 2026-12-04T11:51:00+05:30,labels,single-day
 2026-12-05T10:04:00+05:30,fixtures,busy-week
 2026-12-05T11:39:00+05:30,filters,weekend-activity
+2026-12-05T17:56:00+05:30,layout,dense-grid
